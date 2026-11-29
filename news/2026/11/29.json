@@ -1,0 +1,99 @@
+{
+  "edition": "2026-11-29",
+  "edition_label": "Sunday, November 29, 2026",
+  "reading_time": "20 min",
+  "intro": "This week’s AI Gazette highlights advances in model orchestration, open‑source tooling, and benchmarks that improve fairness, reliability and hardware performance across the ecosystem.",
+  "generated_at": "2026-11-29T16:46:39.111Z",
+  "articles": [
+    {
+      "headline": "Google adds Gemini 4 Hydrogen, Neon and Orchestrator to cut cost and latency",
+      "summary": "Google unveiled two new Gemini 4 variants—Hydrogen, optimized for speed and low cost, and Neon, a balanced performer—alongside the Orchestrator framework that lets a planner model direct a smaller executor model for coding tasks. Early tests show the planner‑executor pair matches single‑model accuracy while finishing 19% faster and using 24% fewer tokens, demonstrating practical gains from multi‑model pipelines.",
+      "why_it_matters": "The approach proves that coordinated models can deliver comparable quality at lower compute expense, a key factor for scaling AI services economically.",
+      "category": "Agents",
+      "importance": 9.2,
+      "reading_time": "3 min",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "source_name": "The Batch"
+    },
+    {
+      "headline": "llama.cpp reaches 1.0, expanding offline AI capabilities",
+      "summary": "The open‑source llama.cpp project announced its 1.0 release, adding support for new model families, a text‑to‑speech server, and a refreshed chat UI. The library’s GGML backend continues to enable running large language models on laptops, edge devices and other hardware without cloud connectivity, reinforcing its role as a privacy‑preserving inference solution.",
+      "why_it_matters": "By lowering hardware and cloud cost barriers, llama.cpp broadens access to powerful language models for developers and organizations that require on‑device processing.",
+      "category": "Open Source",
+      "importance": 8.9,
+      "reading_time": "2 min",
+      "source": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
+      "source_name": "The Batch"
+    },
+    {
+      "headline": "CLEAR study uncovers a \"Token Tax\" that penalises low‑resource languages",
+      "summary": "Researchers at CLEAR demonstrated that tokenizers for major LLMs can require up to 17 times more tokens to represent non‑English text, inflating inference costs for many languages. Their analysis showed Gemini’s tokenizer performed best among the models evaluated, but the disparity remains significant across the landscape.",
+      "why_it_matters": "The token tax threatens equitable AI adoption worldwide, as higher costs could limit deployment of language technologies in under‑represented linguistic communities.",
+      "category": "Research",
+      "importance": 8.7,
+      "reading_time": "2 min",
+      "source": "https://clear-languages.org/blog/the-tokenizer-tax",
+      "source_name": "The Batch"
+    },
+    {
+      "headline": "AscendGYM benchmark targets AI‑designed kernels on Huawei NPUs",
+      "summary": "A team of Chinese researchers released AscendGYM, a cost‑aware benchmark suite for evaluating and optimizing AI‑generated kernels on Huawei’s Ascend neural‑processing units. The suite measures performance, power and monetary cost, offering a pathway for domestic hardware developers to improve efficiency despite export restrictions.",
+      "why_it_matters": "Providing a transparent performance metric helps China narrow the AI hardware gap and encourages more efficient, locally‑produced AI accelerators.",
+      "category": "Research",
+      "importance": 8.4,
+      "reading_time": "2 min",
+      "source": "https://substack.com/redirect/4fdc8c22-144e-4470-89c0-0690e10cd38f?j=eyJ1IjoiN25weXBvIn0.Mt4BEDDXrM3k_L3aoyx28a-LFasSvXPtP8RvEI7UqtU",
+      "source_name": "Import AI"
+    },
+    {
+      "headline": "SciResearch‑Eval benchmark tests agents’ scientific uncertainty handling",
+      "summary": "Lawrence Livermore National Laboratory introduced SciResearch‑Eval, an interactive benchmark where autonomous agents design experiments, cope with flawed simulators, and report calibrated 95 % confidence intervals for material properties. Early results show only frontier models such as GPT‑6 Astra and Claude Fable 5.2 consistently meet the uncertainty criteria.",
+      "why_it_matters": "Accurate uncertainty quantification is essential for trustworthy AI‑driven scientific discovery and risk‑aware decision making.",
+      "category": "Research",
+      "importance": 8.2,
+      "reading_time": "3 min",
+      "source": "https://substack.com/redirect/ea8cc1af-0321-442f-be1a-ecf716a77480?j=eyJ1IjoiN25weXBvIn0.Mt4BEDDXrM3k_L3aoyx28a-LFasSvXPtP8RvEI7UqtU",
+      "source_name": "Import AI"
+    },
+    {
+      "headline": "Noeri launches to build plural intelligence with small model teams",
+      "summary": "Stanford professors Yejin Choi and Carlos Guestrin founded Noeri, a startup that continuously trains small, specialized models and orchestrates them as a team to outperform larger frontier models at lower cost. The approach aims to decentralise AI power and reshape the political economy of the AI frontier.",
+      "why_it_matters": "If successful, Noeri’s model‑team strategy could lower entry barriers and reduce concentration of AI capabilities among a few large providers.",
+      "category": "Startups",
+      "importance": 8,
+      "reading_time": "2 min",
+      "source": "https://substack.com/redirect/090e9da7-2701-4c20-92eb-d08b8bba5cda?j=eyJ1IjoiN25weXBvIn0.Mt4BEDDXrM3k_L3aoyx28a-LFasSvXPtP8RvEI7UqtU",
+      "source_name": "Import AI"
+    },
+    {
+      "headline": "A2A‑UAV dataset provides 2.5 TB of multimodal drone detection data",
+      "summary": "Researchers from Nanjing University and HKUST released the A2A‑UAV dataset, comprising 2.5 TB of synchronized RGB, thermal, RF and radar recordings for air‑to‑air drone detection across day, night and varied environments. The resource supports training of robust perception models for both civilian safety and defense applications.",
+      "why_it_matters": "High‑quality, multimodal data is critical for developing reliable autonomous drone detection systems, a growing security and air‑traffic concern.",
+      "category": "Vision",
+      "importance": 7.8,
+      "reading_time": "2 min",
+      "source": "https://substack.com/redirect/eda1f55e-76f4-43e0-9bbf-965556b73c9e?j=eyJ1IjoiN25weXBvIn0.Mt4BEDDXrM3k_L3aoyx28a-LFasSvXPtP8RvEI7UqtU",
+      "source_name": "Import AI"
+    },
+    {
+      "headline": "Fugu orchestrator blends models from multiple providers task‑by‑task",
+      "summary": "Sakana’s Fugu platform extends multi‑model orchestration beyond a single vendor, dynamically selecting Google, OpenAI or Anthropic models for each subtask in a workflow. The system aims to optimise performance, cost and latency by leveraging the strengths of each provider where appropriate.",
+      "why_it_matters": "Vendor‑agnostic orchestration gives developers flexibility to balance cost and capability, reducing lock‑in risk while maximizing task efficiency.",
+      "category": "Agents",
+      "importance": 7.5,
+      "reading_time": "2 min",
+      "source": "https://www.deeplearning.ai/the-batch/fugu-blends-models-task-by-task",
+      "source_name": "The Batch"
+    },
+    {
+      "headline": "llama.cpp ranks among GitHub’s fastest‑growing open‑source projects",
+      "summary": "GitHub’s 2026 Octoverse report placed llama.cpp in the top five projects for contributor growth and third for overall engagement, reflecting rapid community adoption of the library for on‑device LLM inference.",
+      "why_it_matters": "Strong developer momentum signals continued innovation and ecosystem support for offline AI tooling, encouraging further contributions and integrations.",
+      "category": "Open Source",
+      "importance": 7.2,
+      "reading_time": "1 min",
+      "source": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+      "source_name": "The Batch"
+    }
+  ]
+}
