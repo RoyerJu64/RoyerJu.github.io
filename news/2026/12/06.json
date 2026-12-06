@@ -1,0 +1,79 @@
+{
+  "edition": "2026-12-06",
+  "edition_label": "Sunday, December 6, 2026",
+  "reading_time": "12 min",
+  "intro": "This week saw major advances in large language models, AI‑driven scientific research, and the growing role of AI in infrastructure and robotics.",
+  "generated_at": "2026-12-06T16:52:14.132Z",
+  "articles": [
+    {
+      "headline": "OpenAI unveils GPT‑6.2 Astra and Sol, cutting costs while boosting reasoning",
+      "summary": "OpenAI announced two new models: GPT‑6.2 Astra, a frontier‑class model with stronger reasoning and tool‑use capabilities, priced about 20% lower than its predecessor, and GPT‑6.2 Sol, a cost‑effective variant aimed at everyday tasks. Both models extend the company’s push for higher performance per dollar and are expected to accelerate enterprise adoption of proprietary LLMs.",
+      "why_it_matters": "The price‑performance improvement sets a new benchmark for commercial LLMs, influencing budgeting decisions across AI‑heavy enterprises.",
+      "category": "LLM",
+      "importance": 9.2,
+      "reading_time": "2 min",
+      "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "source_name": "The Batch | Import AI"
+    },
+    {
+      "headline": "Anthropic researcher claims AI‑generated proof of the Generalized Riemann Hypothesis",
+      "summary": "Levent Alpöge used an unreleased Claude model to produce a formal proof of the Generalized Riemann Hypothesis, verified through the Lean theorem prover and Mathlib library. While the proof is not yet human‑readable, the claim marks the first AI‑assisted attempt at a Millennium Prize problem, suggesting a new direction for mathematical research.",
+      "why_it_matters": "If validated, the result would demonstrate AI’s capacity to contribute to deep, unsolved problems in mathematics, reshaping research methodology.",
+      "category": "Research",
+      "importance": 8.9,
+      "reading_time": "2 min",
+      "source": "https://alpo.ge/remark.pdf",
+      "source_name": "The Batch | Import AI"
+    },
+    {
+      "headline": "WorldLeague benchmark reveals AI’s current limits in robot simulation",
+      "summary": "The National University of Singapore released WorldLeague, a suite of 60 simulated robot tasks covering navigation, manipulation and state‑tracking. Proprietary models such as Claude Fable 5.2 achieved roughly 22% success, while open‑weight models lagged far behind, highlighting a sizable performance gap between closed and open systems.",
+      "why_it_matters": "The results provide a concrete measure of embodied AI progress and underscore the competitive advantage of proprietary LLMs in robotics applications.",
+      "category": "Robotics",
+      "importance": 8.5,
+      "reading_time": "2 min",
+      "source": "https://substack.com/redirect/06f3c460-4d9e-43ae-bf3a-361c8ca7b5b1?j=eyJ1IjoiN25weXBvIn0.Mt4BEDDXrM3k_L3aoyx28a-LFasSvXPtP8RvEI7UqtU",
+      "source_name": "Import AI | Import AI"
+    },
+    {
+      "headline": "Google’s HardwareDx cuts GPU downtime with AI‑driven fault diagnosis",
+      "summary": "Google introduced HardwareDx, a graph‑based foundation model that classifies datacenter hardware faults with over 95% precision and recall. Early deployments reduced GPU downtime by 18.3% and cut quality‑assurance time by roughly 28% across more than 50 clusters.",
+      "why_it_matters": "Improved self‑healing infrastructure lowers operational costs and increases reliability for the massive compute workloads that power modern AI services.",
+      "category": "Business",
+      "importance": 8.2,
+      "reading_time": "2 min",
+      "source": "https://substack.com/redirect/869bec0a-dc47-499f-8089-62ebeaf4cf02?j=eyJ1IjoiN25weXBvIn0.Mt4BEDDXrM3k_L3aoyx28a-LFasSvXPtP8RvEI7UqtU",
+      "source_name": "Import AI | Import AI"
+    },
+    {
+      "headline": "FrontierEE benchmark lets AI agents run real electrical‑engineering labs",
+      "summary": "Evident Machines launched FrontierEE, a benchmark where AI agents control networked lab instruments and request human interventions. Claude Fable 5.2 achieved a 36.7% pass rate, showing promise for autonomous scientific experimentation.",
+      "why_it_matters": "The benchmark demonstrates tangible progress toward AI‑run laboratories, a step that could accelerate discovery in engineering domains.",
+      "category": "Robotics",
+      "importance": 7.9,
+      "reading_time": "2 min",
+      "source": "https://substack.com/redirect/1dfac514-ab70-4e8d-b6f9-f1f9ddbaa7ec?j=eyJ1IjoiN25weXBvIn0.Mt4BEDDXrM3k_L3aoyx28a-LFasSvXPtP8RvEI7UqtU",
+      "source_name": "Import AI | Import AI"
+    },
+    {
+      "headline": "OpenWorker Harness SDK released as open‑source toolkit for AI agents",
+      "summary": "The OpenWorker Harness SDK, now publicly available on GitHub, offers building blocks for wrapping LLMs with context, tool access and safety guardrails. It enables developers to create customizable agent harnesses without starting from scratch.",
+      "why_it_matters": "By lowering the engineering barrier, the SDK encourages broader experimentation and safer deployment of agent‑based applications.",
+      "category": "Open Source",
+      "importance": 7.5,
+      "reading_time": "1 min",
+      "source": "https://github.com/andrewyng/openworker/blob/main/harness/README.md",
+      "source_name": "The Batch | Import AI"
+    },
+    {
+      "headline": "Video‑to‑physics model pushes multimodal reasoning beyond static images",
+      "summary": "A new research study presented a video‑to‑physics model capable of inferring physical dynamics directly from raw video streams. The system extends multimodal reasoning to include temporal and physical understanding, opening avenues for robotics simulation and real‑world scene analysis.",
+      "why_it_matters": "Integrating physical reasoning with vision broadens AI’s applicability to tasks that require understanding of motion and forces, such as autonomous manipulation.",
+      "category": "Vision",
+      "importance": 7.1,
+      "reading_time": "1 min",
+      "source": "",
+      "source_name": "The Batch | Import AI"
+    }
+  ]
+}
