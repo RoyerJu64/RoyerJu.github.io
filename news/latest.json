@@ -1,79 +1,89 @@
 {
-  "edition": "2026-12-06",
-  "edition_label": "Sunday, December 6, 2026",
-  "reading_time": "12 min",
-  "intro": "This week saw major advances in large language models, AI‑driven scientific research, and the growing role of AI in infrastructure and robotics.",
-  "generated_at": "2026-12-06T16:52:14.132Z",
+  "edition": "2026-12-13",
+  "edition_label": "Sunday, December 13, 2026",
+  "reading_time": "35 min",
+  "intro": "This week saw major moves in open‑weight models, AI‑driven security alerts, and new evidence of how generative tools affect learning and research practices.",
+  "generated_at": "2026-12-13T23:32:18.454Z",
   "articles": [
     {
-      "headline": "OpenAI unveils GPT‑6.2 Astra and Sol, cutting costs while boosting reasoning",
-      "summary": "OpenAI announced two new models: GPT‑6.2 Astra, a frontier‑class model with stronger reasoning and tool‑use capabilities, priced about 20% lower than its predecessor, and GPT‑6.2 Sol, a cost‑effective variant aimed at everyday tasks. Both models extend the company’s push for higher performance per dollar and are expected to accelerate enterprise adoption of proprietary LLMs.",
-      "why_it_matters": "The price‑performance improvement sets a new benchmark for commercial LLMs, influencing budgeting decisions across AI‑heavy enterprises.",
-      "category": "LLM",
+      "headline": "NSA warns AI‑exposed crypto flaws, urges post‑quantum shift",
+      "summary": "The National Security Agency announced that recent AI‑generated attacks on lattice‑based cryptography reveal practical vulnerabilities, prompting an immediate call for operators to adopt post‑quantum encryption. The agency cites findings from OpenAI and Anthropic that, while requiring quantum‑scale hardware to exploit, demonstrate that AI can accelerate cryptanalytic research and threaten current security standards.",
+      "why_it_matters": "If unaddressed, AI‑facilitated cryptanalysis could undermine the confidentiality of critical infrastructure and communications.",
+      "category": "Regulation",
       "importance": 9.2,
-      "reading_time": "2 min",
-      "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-      "source_name": "The Batch | Import AI"
+      "reading_time": "3 min",
+      "source": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source_name": "The Batch"
     },
     {
-      "headline": "Anthropic researcher claims AI‑generated proof of the Generalized Riemann Hypothesis",
-      "summary": "Levent Alpöge used an unreleased Claude model to produce a formal proof of the Generalized Riemann Hypothesis, verified through the Lean theorem prover and Mathlib library. While the proof is not yet human‑readable, the claim marks the first AI‑assisted attempt at a Millennium Prize problem, suggesting a new direction for mathematical research.",
-      "why_it_matters": "If validated, the result would demonstrate AI’s capacity to contribute to deep, unsolved problems in mathematics, reshaping research methodology.",
-      "category": "Research",
-      "importance": 8.9,
+      "headline": "Amazon launches Ergo, a 1.1‑trillion‑parameter open‑weight LLM for coding agents",
+      "summary": "Amazon unveiled Ergo, a 1.1‑trillion‑parameter open‑weight language model optimized for software development tasks. Weighs are freely downloadable, support up to 1 048 576 tokens, and include tool‑calling, streaming, and a Turbo mode. In the Artificial Analysis Intelligence Index, Ergo ranks second among open‑weight models, trailing only Kimi K3.1 Pro.",
+      "why_it_matters": "Free, high‑performance coding models lower entry barriers for enterprises and developers building AI‑assisted software tools.",
+      "category": "LLM",
+      "importance": 8.8,
       "reading_time": "2 min",
-      "source": "https://alpo.ge/remark.pdf",
-      "source_name": "The Batch | Import AI"
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "source_name": "The Batch"
     },
     {
-      "headline": "WorldLeague benchmark reveals AI’s current limits in robot simulation",
-      "summary": "The National University of Singapore released WorldLeague, a suite of 60 simulated robot tasks covering navigation, manipulation and state‑tracking. Proprietary models such as Claude Fable 5.2 achieved roughly 22% success, while open‑weight models lagged far behind, highlighting a sizable performance gap between closed and open systems.",
-      "why_it_matters": "The results provide a concrete measure of embodied AI progress and underscore the competitive advantage of proprietary LLMs in robotics applications.",
-      "category": "Robotics",
+      "headline": "Google's CellGemma LLM predicts cellular response to drugs",
+      "summary": "Google introduced CellGemma, a cell‑level large language model trained on 564 million single‑cell profiles (over 500 billion tokens). The model can forecast transcriptional changes caused by drugs, cytokines, CRISPR edits, and clinical perturbations, outperforming existing baselines and enabling virtual screening for cancer therapeutics.",
+      "why_it_matters": "It offers a scalable, cost‑effective way to conduct in‑silico experiments, potentially accelerating drug discovery pipelines.",
+      "category": "LLM",
       "importance": 8.5,
-      "reading_time": "2 min",
-      "source": "https://substack.com/redirect/06f3c460-4d9e-43ae-bf3a-361c8ca7b5b1?j=eyJ1IjoiN25weXBvIn0.Mt4BEDDXrM3k_L3aoyx28a-LFasSvXPtP8RvEI7UqtU",
-      "source_name": "Import AI | Import AI"
+      "reading_time": "3 min",
+      "source": "https://substack.com/redirect/9742e352-3120-467d-b510-01e483746e2f?j=eyJ1IjoiN25weXBvIn0.Mt4BEDDXrM3k_L3aoyx28a-LFasSvXPtP8RvEI7UqtU",
+      "source_name": "Import AI"
     },
     {
-      "headline": "Google’s HardwareDx cuts GPU downtime with AI‑driven fault diagnosis",
-      "summary": "Google introduced HardwareDx, a graph‑based foundation model that classifies datacenter hardware faults with over 95% precision and recall. Early deployments reduced GPU downtime by 18.3% and cut quality‑assurance time by roughly 28% across more than 50 clusters.",
-      "why_it_matters": "Improved self‑healing infrastructure lowers operational costs and increases reliability for the massive compute workloads that power modern AI services.",
-      "category": "Business",
-      "importance": 8.2,
+      "headline": "Meta releases Muse Spark Open, an 816‑billion‑parameter open‑weight model",
+      "summary": "Meta made Muse Spark Open publicly available under a commercial‑use license capped at $20 million in revenue. The 816‑billion‑parameter model joins the growing pool of large open‑weight models, giving researchers and product teams broader options for building AI applications without licensing fees.",
+      "why_it_matters": "Expands the U.S. open‑weight ecosystem, fostering competition and innovation in commercial AI development.",
+      "category": "Open Source",
+      "importance": 8.1,
       "reading_time": "2 min",
-      "source": "https://substack.com/redirect/869bec0a-dc47-499f-8089-62ebeaf4cf02?j=eyJ1IjoiN25weXBvIn0.Mt4BEDDXrM3k_L3aoyx28a-LFasSvXPtP8RvEI7UqtU",
-      "source_name": "Import AI | Import AI"
+      "source": "https://www.deeplearning.ai/the-batch/meta-releases-wonder-opens-spark",
+      "source_name": "The Batch"
     },
     {
-      "headline": "FrontierEE benchmark lets AI agents run real electrical‑engineering labs",
-      "summary": "Evident Machines launched FrontierEE, a benchmark where AI agents control networked lab instruments and request human interventions. Claude Fable 5.2 achieved a 36.7% pass rate, showing promise for autonomous scientific experimentation.",
-      "why_it_matters": "The benchmark demonstrates tangible progress toward AI‑run laboratories, a step that could accelerate discovery in engineering domains.",
-      "category": "Robotics",
+      "headline": "Horizon agent autonomously creates 38 open‑source models on Hugging Face",
+      "summary": "An Opus 5.5‑based autonomous agent, supplied with GPU credits and a Hugging Face account, built and published 38 models over eight weeks, achieving more than 250 k downloads and contributing code to GitHub while requiring only about 15 minutes of human oversight per day.",
+      "why_it_matters": "Demonstrates that AI can independently conduct research and product development, reshaping how open‑source AI ecosystems grow.",
+      "category": "Agents",
       "importance": 7.9,
       "reading_time": "2 min",
-      "source": "https://substack.com/redirect/1dfac514-ab70-4e8d-b6f9-f1f9ddbaa7ec?j=eyJ1IjoiN25weXBvIn0.Mt4BEDDXrM3k_L3aoyx28a-LFasSvXPtP8RvEI7UqtU",
-      "source_name": "Import AI | Import AI"
+      "source": "https://substack.com/redirect/69c94e6e-9689-48ad-8c17-fabed8d2f6ea?j=eyJ1IjoiN25weXBvIn0.Mt4BEDDXrM3k_L3aoyx28a-LFasSvXPtP8RvEI7UqtU",
+      "source_name": "Import AI"
     },
     {
-      "headline": "OpenWorker Harness SDK released as open‑source toolkit for AI agents",
-      "summary": "The OpenWorker Harness SDK, now publicly available on GitHub, offers building blocks for wrapping LLMs with context, tool access and safety guardrails. It enables developers to create customizable agent harnesses without starting from scratch.",
-      "why_it_matters": "By lowering the engineering barrier, the SDK encourages broader experimentation and safer deployment of agent‑based applications.",
-      "category": "Open Source",
+      "headline": "New memory architecture boosts long‑term reasoning in AI agents",
+      "summary": "Researchers presented Agent Workflow Memory, a novel architecture that lets autonomous agents store and retrieve workflow steps across sessions. Experiments show significant gains on complex multi‑step tasks that require sustained context.",
+      "why_it_matters": "Improves the reliability of AI agents in real‑world applications where tasks span multiple interactions.",
+      "category": "Agents",
       "importance": 7.5,
-      "reading_time": "1 min",
-      "source": "https://github.com/andrewyng/openworker/blob/main/harness/README.md",
-      "source_name": "The Batch | Import AI"
+      "reading_time": "2 min",
+      "source": "https://arxiv.org/abs/2409.07429",
+      "source_name": "The Batch"
     },
     {
-      "headline": "Video‑to‑physics model pushes multimodal reasoning beyond static images",
-      "summary": "A new research study presented a video‑to‑physics model capable of inferring physical dynamics directly from raw video streams. The system extends multimodal reasoning to include temporal and physical understanding, opening avenues for robotics simulation and real‑world scene analysis.",
-      "why_it_matters": "Integrating physical reasoning with vision broadens AI’s applicability to tasks that require understanding of motion and forces, such as autonomous manipulation.",
-      "category": "Vision",
-      "importance": 7.1,
-      "reading_time": "1 min",
-      "source": "",
-      "source_name": "The Batch | Import AI"
+      "headline": "Study finds AI chatbots hurt long‑term learning despite short‑term gains",
+      "summary": "A University of Pennsylvania study reported that students using GPT‑4 improved practice test scores by 48 % but performed 17 % worse on closed‑book exams, suggesting that AI assistance can impair retention of knowledge over time.",
+      "why_it_matters": "Highlights potential educational drawbacks of pervasive AI tutoring, informing policy and curriculum design.",
+      "category": "Research",
+      "importance": 7.2,
+      "reading_time": "2 min",
+      "source": "https://pnas.org/doi/10.1073/pnas.2422633122",
+      "source_name": "The Batch"
+    },
+    {
+      "headline": "BosonAI launches multilingual benchmark for zero‑shot voice cloning",
+      "summary": "The BosonAI team released the Higgs‑Multilingual benchmark, evaluating voice‑cloning models across 110 languages and 8,000+ speakers. Results expose performance gaps in low‑resource languages and underline the ease with which synthetic voices can be generated.",
+      "why_it_matters": "Raises awareness of security and phishing risks posed by realistic, multilingual voice‑cloning technology.",
+      "category": "Research",
+      "importance": 6.9,
+      "reading_time": "2 min",
+      "source": "https://substack.com/redirect/05a799e6-c8d7-4101-ac20-bf4ebf01481b?j=eyJ1IjoiN25weXBvIn0.Mt4BEDDXrM3k_L3aoyx28a-LFasSvXPtP8RvEI7UqtU",
+      "source_name": "Import AI"
     }
   ]
 }
