@@ -490,6 +490,32 @@ h2.section-title {
   background: #000;
 }
 .proj-video-credit { font-size: .7rem; color: var(--muted); margin-top: .5rem; }
+.proj-update {
+  display: flex; gap: .85rem; align-items: flex-start;
+  margin: var(--space-3) 0 var(--space-2); max-width: var(--measure);
+  padding: var(--space-2) var(--space-3);
+  background: var(--accent-tint);
+  border: 1px solid var(--accent);
+  border-left-width: 4px;
+}
+.proj-update svg { width: 22px; height: 22px; flex-shrink: 0; margin-top: .1rem; color: var(--accent); stroke-width: 1.75; }
+.proj-update-label {
+  display: inline-flex; align-items: center; gap: .5rem; margin-bottom: .3rem;
+  font-family: var(--font-mono); font-size: var(--step--1); font-weight: 500;
+  letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--accent);
+}
+.proj-update-dot {
+  width: 8px; height: 8px; border-radius: 50%; background: var(--accent);
+  animation: proj-update-pulse 2s var(--ease) infinite;
+}
+@keyframes proj-update-pulse {
+  0%   { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 55%, transparent); }
+  70%  { box-shadow: 0 0 0 8px transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+@media (prefers-reduced-motion: reduce) { .proj-update-dot { animation: none; } }
+.proj-update p { font-size: var(--step-0); line-height: 1.5; color: var(--ink); }
+.proj-update strong { font-weight: 600; color: var(--accent-deep); }
 .proj-image { margin: var(--space-3) 0; max-width: var(--measure); }
 .proj-image img {
   display: block;
@@ -690,7 +716,7 @@ footer a { color: var(--accent); text-decoration: none; }
           Thales Alenia Space
           <span class="tl-loc">· Internship, Toulouse, France</span>
         </div>
-        <p class="tl-desc">Designing end-to-end AI solutions for Integration, Validation and Qualification (IVQ) processes in space systems. Implementing <strong>Agentic Generative AI</strong> pipelines for technical document analysis and generation, automated synthesis, and decision support. The system was <strong>deployed across several engineering services and teams</strong>, and its backend was taken over by the AI department to be turned into a <strong>finished industrial product</strong>.</p>
+        <p class="tl-desc">Designing end-to-end AI solutions for Integration, Validation and Qualification (IVQ) processes in space systems. Implementing <strong>Agentic Generative AI</strong> pipelines for technical document analysis and generation, automated synthesis, and decision support. The system was <strong>deployed across several engineering services and teams</strong>, and its backend was taken over by the AI department to be turned into a <strong>finished industrial product</strong>. This system, KYM, is still in active development today and has been chosen as Thales Alenia Space's <strong>main, official AI &amp; agentic assistant</strong>.</p>
         <div class="tl-tags">
           <span class="chip chip-rust">GenAI</span>
           <span class="chip chip-rust">Agents</span>
@@ -831,7 +857,7 @@ footer a { color: var(--accent); text-decoration: none; }
         <ul class="proj-points">
           <li><strong>Technical Core:</strong> built on an Agentic Loop for task decomposition and tool execution, it features an advanced hybrid RAG pipeline: Multi-Query + HyDE for expansion, parallel vector and BM25 search, merged via RRF Fusion and optimized by a final Reranking step.</li>
           <li><strong>Other Use Cases:</strong> automates Technical Documentation Generation through iterative agent loops, and drives a Failure Segmentation Agent using specialized tool implementations to parse logs and isolate complex system faults.</li>
-          <li><strong>Confidentiality:</strong> strictly confidential. All code, architecture, and data are the exclusive property of the company.</li>
+          <li><strong>Confidentiality:</strong> code and data remain the exclusive property of Thales Alenia Space; the report and slides below are published with the company's approval.</li>
         </ul>
         <div class="proj-video">
           <p class="proj-video-title">Watch the KYM presentation</p>
@@ -841,8 +867,16 @@ footer a { color: var(--accent); text-decoration: none; }
           </video>
           <p class="proj-video-credit">This video was made by myself using the Remotion framework.</p>
         </div>
+        <div class="proj-update" role="note">
+          <i data-lucide="badge-check"></i>
+          <div>
+            <span class="proj-update-label"><span class="proj-update-dot" aria-hidden="true"></span>Latest update</span>
+            <p>KYM is <strong>still in active development</strong> and has been chosen as the <strong>main, official AI &amp; agentic assistant of Thales Alenia Space</strong>.</p>
+          </div>
+        </div>
         <div class="proj-row-links">
           <a href="reports/KYM_Report.pdf" target="_blank" class="proj-link proj-link-btn"><i data-lucide="file-text"></i> Report (PDF)</a>
+          <a href="reports/KYM_Slides.pdf" target="_blank" class="proj-link">Slides <i data-lucide="arrow-up-right"></i></a>
         </div>
       </div>
 

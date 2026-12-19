@@ -10,7 +10,21 @@ const MODEL = "openai/gpt-oss-20b";
 const MAX_QUESTION_LEN = 2000;
 
 // ---- Report routing: which full report to inject based on the question ----
+// The first matching entry wins (one report per question), so the KYM entries come first:
+// KYM questions often contain words like "agent" that would otherwise route to the RL report.
 const REPORTS = [
+  {
+    key: "slides_kym",
+    // Only when the question is about KYM *and* its defense presentation.
+    requires: ["kym", "knowledge yield", "thales", "alenia"],
+    keywords: ["slide", "deck", "defense", "defence", "soutenance", "presentation", "backup"],
+  },
+  {
+    key: "report_kym",
+    keywords: ["kym", "knowledge yield", "thales", "alenia", "retrieval", "hyde", "rrf", "rerank",
+               "qdrant", "bge-m3", "docling", "diagnostic", "mco", "ivv", "subagent", "keycloak",
+               "fastapi", "on-premise", "offline", "official assistant", "internship report"],
+  },
   {
     key: "report_dg_inria",
     keywords: ["dg", "galerkin", "pyramid", "inria", "geos", "mesh", "bergot",
@@ -33,11 +47,12 @@ const REPORTS = [
   },
 ];
 
-function pickReports(question) {
+export function pickReports(question) {
   const q = question.toLowerCase();
   const hits = [];
   for (const r of REPORTS) {
-    if (r.keywords.some((k) => q.includes(k))) hits.push(r.key);
+    const inScope = !r.requires || r.requires.some((k) => q.includes(k));
+    if (inScope && r.keywords.some((k) => q.includes(k))) hits.push(r.key);
   }
   // Inject at most one full report to stay well within free-tier token limits.
   return hits.slice(0, 1);
@@ -58,7 +73,7 @@ RULES:
 - Always answer in English, regardless of the language of the question.
 - Be concise, professional, and friendly. Prefer 2-5 sentences unless asked for detail.
 - Only use the information provided below. Do NOT invent facts, dates, numbers, employers, or technologies. If something is not in the context, say you don't have that information and suggest contacting Julien directly.
-- The KYM project at Thales is CONFIDENTIAL. You may share only the short summary in the profile. If asked for more detail (architecture internals, code, data, specifics beyond the summary), politely explain it is confidential and cannot be shared.
+- KYM (Julien's Thales Alenia Space project): its full report and its internship-defense slides are published on this site with Thales Alenia Space's approval, and their content may be provided below — you may use it. Never go beyond these documents: code, data, internal documents and the names of Thales Alenia Space staff are not public; do not guess or invent them. When KYM comes up, mention its latest status: it is still in active development and has been chosen as the main, official AI & agentic assistant of Thales Alenia Space. Point visitors to the KYM report and slides on the site for details.
 - Speak about Julien in the third person ("Julien did..."), not as if you were him.
 - If asked something unrelated to Julien (general knowledge, coding help, etc.), gently redirect: you're here to talk about Julien and his work.
 - When relevant, point visitors to the project reports, GitHub, or the contact section of the site.
