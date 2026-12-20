@@ -1,0 +1,59 @@
+{
+  "edition": "2026-12-20",
+  "edition_label": "Sunday, December 20, 2026",
+  "reading_time": "5 min",
+  "intro": "This week saw major advances in multimodal AI models and a contentious US legislative proposal that could reshape open‑weight model distribution.",
+  "generated_at": "2026-12-20T14:06:31.537Z",
+  "articles": [
+    {
+      "headline": "OpenAI unveils GPT‑6.3 Astra with persistent multimodal mode and previews Skydive assistant",
+      "summary": "OpenAI announced GPT‑6.3 Astra, a multimodal model that processes text, images, video and audio with a 1.05 M token context and a new persistent mode that can run on a single task for up to 24 hours. The company also demoed Skydive, an always‑on assistant that monitors screen and voice inputs on a Mac, leveraging Astra’s persistent capabilities for real‑time computer control. The offering promises lower per‑task compute costs and new productivity workflows.",
+      "why_it_matters": "Persistent multimodal models enable always‑on assistants that can handle complex, long‑duration tasks, opening new enterprise and consumer use cases.",
+      "category": "LLM",
+      "importance": 9.2,
+      "reading_time": "1 min",
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source_name": "The Batch"
+    },
+    {
+      "headline": "Google launches Gemini 4 Live and Live Translate for real‑time multilingual interaction",
+      "summary": "Google introduced Gemini 4 Live, adding real‑time interaction capabilities to its Gemini 4 family, and Gemini 4 Live Translate, which provides on‑the‑fly multilingual translation. Both models aim to improve conversational AI experiences and cross‑language communication for consumers and businesses, building on Gemini’s existing multimodal strengths.",
+      "why_it_matters": "Real‑time, multilingual AI services broaden accessibility and productivity for global users, accelerating adoption in customer support and collaboration tools.",
+      "category": "LLM",
+      "importance": 8.5,
+      "reading_time": "1 min",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "source_name": "The Batch"
+    },
+    {
+      "headline": "Alibaba’s Qwen4‑35B‑A3B runs on laptops via SSD‑based lookup table",
+      "summary": "Alibaba released Qwen4‑35B‑A3B, a 35 billion‑parameter open‑weight model that stores a 20.5 billion‑parameter lookup table on SSD, allowing the full model to run on laptops with as little as 18 GB RAM. The model supports text, images and video, includes tool‑calling and web‑search features, and leads open‑weight benchmark rankings.",
+      "why_it_matters": "Demonstrating that large models can be run locally on modest hardware lowers barriers to entry and enhances data privacy for developers and end‑users.",
+      "category": "Open Source",
+      "importance": 7.9,
+      "reading_time": "1 min",
+      "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source_name": "The Batch"
+    },
+    {
+      "headline": "U.S. Senate proposes TRACE Act requiring registration to download open‑weight models",
+      "summary": "Senate Bill 1038, introduced on Dec 9, would mandate platforms such as Hugging Face and GitHub to collect user registrations before allowing downloads of many open‑weight AI models. Proponents argue it improves security, while critics warn it could impede open‑source AI research and create barriers for legitimate users.",
+      "why_it_matters": "If enacted, the bill could significantly restrict the free distribution of AI models, affecting research collaboration and the broader open‑source ecosystem.",
+      "category": "Regulation",
+      "importance": 7.2,
+      "reading_time": "1 min",
+      "source": "https://congress.gov/bill/119th-congress/senate-bill/1038",
+      "source_name": "The Batch"
+    },
+    {
+      "headline": "Open Intelligence Foundation opposes TRACE Act in open‑letter signed by AI leaders",
+      "summary": "The Open Intelligence Foundation released an open letter, signed by figures such as Yann LeCun and Jeff Dean, condemning the TRACE Act as a threat to freedom of knowledge and a barrier to open‑weight model distribution. The letter seeks to mobilise the research community against the proposed legislation.",
+      "why_it_matters": "Coordinated opposition from leading AI experts could influence legislative outcomes and preserve open‑source model accessibility.",
+      "category": "Regulation",
+      "importance": 6.8,
+      "reading_time": "1 min",
+      "source": "https://openintelligence.foundation/protect-open-models/",
+      "source_name": "The Batch"
+    }
+  ]
+}
